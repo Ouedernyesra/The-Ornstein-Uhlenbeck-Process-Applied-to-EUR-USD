@@ -11,7 +11,7 @@
  
 📄 Présentation : [`presentation/Ornstein_Uhlenbeck_EURUSD.pptx`](presentation/Ornstein_Uhlenbeck_EURUSD.pptx)
 
-📓 Notebook : [`notebooks/OU_EURUSD_Kaggle_Historical_Data.ipynb`](notebooks/OU_EURUSD_Kaggle_Historical_Data.ipynb)
+📓 Notebook : [`OU_EURUSD_Kaggle_Historical_Data_adapte.ipynb`](OU_EURUSD_Kaggle_Historical_Data_adapte.ipynb)
 
 🇬🇧 English version: [`README.md`](README.md)
  
