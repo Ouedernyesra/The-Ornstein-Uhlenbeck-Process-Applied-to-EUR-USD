@@ -3,17 +3,13 @@
 ### *Le retour vers la moyenne décrit-il la dynamique des variations de EUR/USD ?*
  
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
-![Jupyter](OU_EURUSD_Kaggle_Historical_Data_adapte.ipynb)
+![Jupyter](https://img.shields.io/badge/Notebook-Jupyter-orange)
 ![Sujet](https://img.shields.io/badge/Sujet-Processus%20stochastiques%20%7C%20Finance%20quantitative-informational)
 ![Licence](https://img.shields.io/badge/Licence-MIT-green)
  
 > Projet éducatif de data science : théorie du processus d'Ornstein–Uhlenbeck (OU), estimation par maximum de vraisemblance (EMV), simulation de Monte Carlo et test critique du modèle sur 19 ans de données journalières EUR/USD.
  
-📄 Présentation : [`presentation/Ornstein_Uhlenbeck_EURUSD.pptx`](presentation/Ornstein_Uhlenbeck_EURUSD.pptx)
 
-📓 Notebook : [`OU_EURUSD_Kaggle_Historical_Data_adapte.ipynb`](OU_EURUSD_Kaggle_Historical_Data_adapte.ipynb)
-
-🇬🇧 English version: [`README.md`](README.md)
  
 ---
  
