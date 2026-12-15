@@ -3,7 +3,7 @@
 ### *Le retour vers la moyenne décrit-il la dynamique des variations de EUR/USD ?*
  
 ![Python](https://img.shields.io/badge/Python-3.9%2B-blue)
-![Jupyter](https://img.shields.io/badge/Notebook-Jupyter-orange)
+![Jupyter](OU_EURUSD_Kaggle_Historical_Data_adapte.ipynb)
 ![Sujet](https://img.shields.io/badge/Sujet-Processus%20stochastiques%20%7C%20Finance%20quantitative-informational)
 ![Licence](https://img.shields.io/badge/Licence-MIT-green)
  
