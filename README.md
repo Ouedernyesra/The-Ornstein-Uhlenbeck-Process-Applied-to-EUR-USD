@@ -238,6 +238,13 @@ jupyter
 - Uhlenbeck, G. E. & Ornstein, L. S. (1930). *On the Theory of the Brownian Motion*. Physical Review, 36(5), 823–841.
 - Øksendal, B. *Stochastic Differential Equations: An Introduction with Applications*. Springer.
 - Jeu de données Kaggle *Historical Data* (taux de change journaliers contre l'USD).
+
+# Data
+
+The dataset is not included in this repository.
+
+1. Download `Historical Data.csv` from Kaggle: https://www.kaggle.com/datasets/<owner>/<dataset-name>
+2. Place it in this folder: `data/Historical Data.csv`
  
 ## 13. Auteur
  
